@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.domainexpansion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PersistentProjectileEntityMixin",
+    "LivingEntityMixin"
+  ],
+  "client": [
+    "HeldItemRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

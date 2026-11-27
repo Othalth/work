@@ -1,0 +1,44 @@
+{
+  "ryoiki_tenkai": {
+    "subtitle": "subtitles.domain_expansion.ryoiki_tenkai",
+    "sounds": [
+      "domain_expansion:ryoiki_tenkai"
+    ]
+  },
+  "domain_perfection": {
+    "subtitle": "subtitles.domain_expansion.domain_perfection",
+    "sounds": [
+      "domain_expansion:domain_perfection"
+    ]
+  },
+  "domain_chimera": {
+    "subtitle": "subtitles.domain_expansion.domain_chimera",
+    "sounds": [
+      "domain_expansion:domain_chimera"
+    ]
+  },
+  "domain_sentencing": {
+    "subtitle": "subtitles.domain_expansion.domain_sentencing",
+    "sounds": [
+      "domain_expansion:domain_sentencing"
+    ]
+  },
+  "domain_protection": {
+    "subtitle": "subtitles.domain_expansion.domain_protection",
+    "sounds": [
+      "domain_expansion:domain_protection"
+    ]
+  },
+  "domain_goodness": {
+    "subtitle": "subtitles.domain_expansion.domain_goodness",
+    "sounds": [
+      "domain_expansion:domain_goodness"
+    ]
+  },
+  "domain_shatter": {
+    "subtitle": "subtitles.domain_expansion.domain_shatter",
+    "sounds": [
+      "domain_expansion:domain_shatter"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "domain_expansion",
+  "version": "${version}",
+  "name": "Domain Expansion Specialty",
+  "description": "Domain Expansion Specialty: 5 craftable Domain Orbs, progressive unbreakable Domain Barriers, courtroom trials, shadow constructs, pocket home domains, and Domain Piercing tridents.",
+  "authors": [
+    "JujutsuBuilder"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.domainexpansion.DomainExpansionMod"
+    ],
+    "client": [
+      "com.domainexpansion.DomainExpansionClient"
+    ]
+  },
+  "mixins": [
+    "domain_expansion.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "itemGroup.domain_expansion.domain_tab": "Domain Expansion Specialty",
+  "block.domain_expansion.domain_barrier": "Domain Barrier",
+  "block.domain_expansion.domain_floor": "Domain Floor",
+  "entity.domain_expansion.shadow_construct": "Shadow Construct",
+  "enchantment.domain_expansion.domain_piercing": "Domain Piercing",
+  "item.domain_expansion.perfection_orb": "Orb of Self-Embodiment of Perfection",
+  "item.domain_expansion.chimera_orb": "Orb of Chimera Shadow Garden",
+  "item.domain_expansion.deadly_sentencing_orb": "Orb of Deadly Sentencing",
+  "item.domain_expansion.protection_orb": "Orb of Protection",
+  "item.domain_expansion.players_goodness_orb": "Orb of Player's Goodness",
+  "subtitles.domain_expansion.ryoiki_tenkai": "Domain Expansion!",
+  "subtitles.domain_expansion.domain_perfection": "領域展開、自閉円頓裹!",
+  "subtitles.domain_expansion.domain_chimera": "領域展開、嵌合暗翳庭!",
+  "subtitles.domain_expansion.domain_sentencing": "領域展開、誅伏賜死!",
+  "subtitles.domain_expansion.domain_protection": "領域展開、守護領域!",
+  "subtitles.domain_expansion.domain_goodness": "領域展開、好意の領域!",
+  "subtitles.domain_expansion.domain_shatter": "Domain Barrier Shatters"
+}
